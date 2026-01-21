@@ -24,12 +24,14 @@ public class Main {
 
             switch (button) {
                 case 1 -> {
+                    // 1. Создать клиента
                     System.out.print("Введите ФИО клиента:");
                     String fullName = scanner.nextLine();
                     Customer customer = bank.createCustomer(fullName);
                     System.out.println("Клиент " + customer.getFullName() + " создан (ID: " + customer.getId()+")");
                 }
                 case 2 -> {
+                    // 2. Открыть дебетовый счёт
                     System.out.print("Введите ID клиента: ");
                     int id = scanner.nextInt();
                     Customer owner = null;
